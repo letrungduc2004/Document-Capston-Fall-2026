@@ -2,8 +2,6 @@
 
 > Software Requirement Specification (SRS) and Software Design Specification (SDS) for the **Graduation Project Management System (GPMS)**, the capstone project of the Faculty of Information Technology, Thuy Loi University (Hanoi, 2026).
 
-![Status](https://img.shields.io/badge/status-completed-green) ![Docs](https://img.shields.io/badge/docs-SRS%20%7C%20SDS-blue)
-
 ---
 
 ## 📌 Table of Contents
@@ -14,9 +12,6 @@
 4. [Business Process Overview](#-business-process-overview)
 5. [Diagram Highlights](#-diagram-highlights)
 6. [Key Business Rules](#-key-business-rules)
-7. [Tools & Techniques](#-tools--techniques)
-8. [What I Learned](#-what-i-learned)
-9. [Team](#-team)
 
 ---
 
@@ -43,17 +38,21 @@
 
 ## 📂 Documents in this Repository
 
-| Document                                                                 | Description                                                                                                                                                                        | Pages |
-| ------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
-| [Report 3 – Software Requirement Specification](./docs/Report_3_SRS.pdf) | Context diagram, business flows, conceptual ERD, use cases, permission matrix, screen inventory, use case specifications, functional & non-functional requirements, business rules | 147   |
-| [Report 4 – Software Design Specification](./docs/Report_4_SDS.pdf)      | Software architecture, package diagram, database design, class & sequence diagrams, security and performance design                                                                | 49    |
+| Document                                                                                                                   | Description                                                                                                                                                                        | Pages |
+| -------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
+| [Report 3 – Software Requirement Specification](./Document%20Capston/Report_3_Software_Requirement_Specification.docx.pdf) | Context diagram, business flows, conceptual ERD, use cases, permission matrix, screen inventory, use case specifications, functional & non-functional requirements, business rules | 147   |
+| [Report 4 – Software Design Specification](./Document%20Capston/Report_4_Software_Design_Specification.docx.pdf)           | Software architecture, package diagram, database design, class & sequence diagrams, security and performance design                                                                | 49    |
 
-```
+```text
 .
-├── docs/
-│   ├── Report_3_SRS.pdf
-│   └── Report_4_SDS.pdf
-├── images/            # diagrams exported as PNG for quick preview
+├── Document Capston/
+│   ├── Report_3_Software_Requirement_Specification.docx.pdf
+│   └── Report_4_Software_Design_Specification.docx.pdf
+├── images/                     # diagrams exported as PNG for quick preview
+│   ├── Conceptual_Erd.drawio.png
+│   ├── Context_Diagram.png
+│   ├── Package_Diagram.png
+│   └── Software_Architecture.png
 └── README.md
 ```
 
@@ -102,23 +101,21 @@
 
 ## 🖼 Diagram Highlights
 
-<!-- Export the diagrams you drew as PNG and place them in /images -->
-
 ### Context Diagram
 
-![Context Diagram](./images/context-diagram.png)
+![Context Diagram](./images/Context_Diagram.png)
 
 ### Conceptual ERD
 
-![Conceptual ERD](./images/conceptual-erd.png)
+![Conceptual ERD](./images/Conceptual_Erd.drawio.png)
 
 ### Software Architecture
 
-![Software Architecture](./images/software-architecture.png)
+![Software Architecture](./images/Software_Architecture.png)
 
-### Sample Sequence Diagram – Submit Advisor Registration
+### Package Diagram
 
-![Sequence Diagram](./images/sequence-submit-advisor-registration.png)
+![Package Diagram](./images/Package_Diagram.png)
 
 ---
 
@@ -131,5 +128,3 @@ A selection of the rules captured in the SRS:
 - **BR-10:** Supervisor assignment uses two approval levels: the lecturer first, then the Head of Major.
 - **BR-14:** A thesis must pass six stages in sequence; each action requires the correct current stage.
 - **BR-17:** A thesis is disqualified if it misses a required milestone (title, outline, final report, examiner review).
-
----
